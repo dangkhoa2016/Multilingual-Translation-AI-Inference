@@ -34,8 +34,8 @@ Issues = "https://github.com/dangkhoa2016/Multilingual-Translation-AI-Inference/
 
 [project.optional-dependencies]
 # FastAPI TestClient needs httpx, but production inference does not.
-demo = ["httpx>=0.28,<0.29"]
-dev = ["pytest>=9,<10", "httpx>=0.28,<0.29", "ruff>=0.14,<1", "nbconvert>=7.16,<8"]
+demo = ["httpx>=0.28,<0.30"]
+dev = ["pytest>=9,<10", "httpx>=0.28,<0.30", "ruff>=0.14,<1", "nbconvert>=7.16,<8"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
